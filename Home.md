@@ -4,5 +4,5 @@ Welcome to the php-logpipe wiki!
 
 ## Relevant pages
 
-* [Frequently Asked Questions (FAQ)](faq)
-* [Planned features/Roadmap](roadmap)
+* [Frequently Asked Questions (FAQ)](Faq)
+* [Planned features/Roadmap](Roadmap)
